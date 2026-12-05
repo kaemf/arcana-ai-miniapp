@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Arcana AI</title>
+    <link rel="stylesheet" href="./assets/gallery/style.css">
+    <link rel="stylesheet" href="./source/font/stylesheet.css">
+</head>
+<body>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <div class="filter">ФИЛЬТР</div>
+    <div class="container">
+
+      <div class="click-a-card">НАЖМИ НА КАРТУ</div>
+
+      <div class="cards"></div>
+
+      <div class="viewer">
+        <img src="./source/decor/close.webp" alt="" class="close-button-viewer">
+        <div class="loader-container">
+          <div class="loader"></div>
+        </div>
+        <div class="content-by-buttons">
+          <div class="internal-content"></div>
+        </div>
+        <div class="overlay-container">
+          <img class="overlay-image" id="modal-img" src="" alt="Image not Transfered">
+          <div class="permanent-item detail">Подробнее</div>
+          <div class="permanent-item meditation">Медитации</div>
+        </div>
+      </div>
+
+      <div class="filter-overlay">
+        <div class="filter-container">
+          <div class="filter-title" title=""></div>
+          <div class="filter-buttons">
+            <div type="high" class="categories-button">Высшие</div>
+            <div type="wand" class="categories-button">Жезлы</div>
+            <div type="cup" class="categories-button">Кубки</div>
+            <div type="sword" class="categories-button">Мечи</div>
+            <div type="pentacle" class="categories-button">Пентакли</div>
+          </div>
+        </div>
+      </div>
+
+      <video class="background-video" autoplay muted loop playsinline src="./source/background/background.MP4"></video>
+    </div>
+
+    <script src="./assets/travia/cards.js"></script>
+    <script src="./assets/travia/getUserId.js"></script>
+    <script src="./assets/travia/typeText.js"></script>
+    <script src="./assets/expand.js"></script>
+    <script src="./assets/yesNo/isMob.js"></script>
+    <script src="./assets/gallery/recreateDOM.js"></script>
+    <script src="./assets/gallery/languageSupport.js"></script>
+    <script src="./assets/gallery/content.js"></script>
+    <script src="./assets/finance_code/inViewport.js"></script>
+    <script src="./assets/gallery/multiLanguage.js"></script>
+    <script src="./assets/gallery/script.js"></script>
+</body>
+</html>

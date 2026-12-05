@@ -1,0 +1,28 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies & Build
+node_modules/
+dist/
+
+# Databases / Caches
+dump.rdb
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+certs/
+*.key
+*.pem
+*.crt
+
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# External Media Assets (videos & PDFs mounted at runtime, kept out of git)
+media/*
+!media/README.md

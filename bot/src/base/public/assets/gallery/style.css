@@ -1,0 +1,380 @@
+@import url('https://fonts.googleapis.com/css2?family=Oi&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Vollkorn+SC:wght@400;600;700;900&display=swap');
+
+@font-face {
+    font-family: 'Snell';
+    src: url('../../source/font/snellroundhand_black.otf') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body, html{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.container{
+    padding: 20px;
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* background: #211e1e; */
+    /* width: 100%; */
+}
+
+.card > .title{
+    font-size: 14px;
+    font-family: "Gilroy";
+}
+
+.cards{
+    color: white;
+    transition: all .3s ease;
+    display: flex;
+    z-index: 2;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.card{
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.first, .second, .third, .card-container, .anim-card-clickable, .quatters, .gpt, .click-a-card{
+    transition: all .3s ease;
+}
+
+.image-content:hover{
+    transform: translate(0px, -5px);
+}
+
+.flip-container, .flipper {
+    perspective: 1000px;
+}
+
+.flipper {
+    position: relative;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.filter{
+    position: fixed;
+    z-index: 3;
+    bottom: 0;
+    padding: 15px 0;
+    width: 100%;
+    text-align: center;
+    transition: all .3s ease;
+    background: linear-gradient(90deg, #2AD0CA, #D252CF);
+    transition: all .3s ease;
+    color: white;
+    font-family: "Gilroy";
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(10px);
+    cursor: pointer;
+}
+
+.filter:hover{
+    box-shadow: 1px 1px 7px 3px #D252CF;
+    text-shadow: 1px 1px 7px #D252CF;
+}
+
+.image-content{
+    cursor: pointer;
+    transition: all .3s ease;
+    width: 120px;
+    height: 175px;
+}
+
+.back, .flip-container.flip .flipper{
+    transform: rotateY(180deg);
+}
+
+.click-a-card{
+    letter-spacing: 0.2em;
+    font-family: "Snell";
+    text-shadow: 0px 0px 20px #EC1797;
+    color: white;
+    font-weight: 100;
+    font-size: 28px;
+    margin-bottom: 50px;
+}
+
+.additional-container{
+    transform: scale(6) translate(2px, 10px);
+}
+
+.viewer, .filter-overlay{
+    position: fixed;
+    z-index: 5;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    transition: all .3s ease;
+    opacity: 0;
+}
+
+.close-button-viewer{
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 30px;
+    cursor: pointer;
+}
+
+.overlay-container{
+    padding-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.overlay-content{
+    transition: all .3s ease;
+    width: 70%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+    border-radius: 10px;
+    background: #373737;
+    color: white;
+    opacity: 0;
+}
+
+.permanent-item{
+    transition: all .3s ease;
+    position: relative;
+    font-family: "Gilroy";
+    color: white;
+    display: flex;
+    width: 60%;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    padding: 0px 15px;
+    min-height: 30px;
+    border-radius: 14px;
+    background: linear-gradient(90deg, #2AD0CA, #D252CF);
+    text-shadow: 0px 0px 20px #EC1797;
+    cursor: pointer;
+}
+
+.permanent-item.detail{
+    margin-top: 30px;
+}
+
+.permanent-item:hover{
+    transform: translate(0px, -2px);
+}
+
+.content-by-buttons{
+    color: white;
+    font-family: 'Gilroy';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    visibility: hidden;
+    display: flex;
+    overflow-x: hidden;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.internal-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 0px;
+    gap: 50px;
+    width: 80%;
+}
+
+.category{
+    transition: all .7s ease;
+    opacity: 0;
+}
+
+.category.f{
+    transform: translate(-50px, 0px);
+}
+
+.category.s{
+    transform: translate(50px, 0px);
+}
+
+.filter-overlay{
+    visibility: hidden;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 6;
+    opacity: 0;
+}
+
+.filter-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 64%;
+    box-shadow: 0px 0px 34px 15px rgba(0,0,0,0.75);
+    box-shadow: inset 0px 0px 34px 15px rgba(255, 255, 255, 0.17);
+    border-radius: 10px;
+    backdrop-filter: blur(4px);
+}
+
+.filter-title{
+    padding: 20px 20px 0 20px;
+    font-family: "Snell";
+    text-shadow: 0px 0px 20px #EC1797;
+    font-size: 22px;
+    color: white;
+    text-align: center;
+}
+
+.filter-buttons{
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    border-radius: 10px;
+    color: black;
+}
+
+.filter-title::before{
+    content: attr(title);
+}
+
+.categories-button{
+    color: white;
+    transition: all .3s ease;
+    position: relative;
+    font-family: "Gilroy";
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 0px 15px;
+    min-height: 30px;
+    box-shadow: 0px 1px 7px -1px rgba(0,0,0,0.77);
+    text-shadow: 1px 1px 7px #D252CF;;
+    border-radius: 14px;
+    border: 1px solid white;
+    cursor: pointer;
+}
+
+.background-video{
+    inset: 0;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    object-fit: cover;
+}
+
+.loader-container{
+    position: absolute;
+    transition: all .3s ease;
+    z-index: 999;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+}
+
+.loader {
+    width: 65px;
+    height: 30px;
+    padding: 0 10px;
+    position: relative;
+}
+
+.loader:before {
+    content: "";
+    position: absolute;
+    border-radius: 50px;
+    box-shadow: 0 0 0 3px inset #fff;
+    animation: l3 0.75s infinite alternate;
+}
+
+.overlay-title{
+    font-weight: 200;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 40px;
+    color: white;
+}
+
+.overlay-image-container{
+    height: 70%;
+    max-width: 90%;
+}
+
+#modal-img{
+    transition: all .3s ease;
+    transform: scale(0);
+    border-radius: 10px;
+    width: 70%;
+    cursor: pointer;
+}
+
+.overlay-title{
+    text-align: center;
+    font-weight: 300;
+    margin-top: 0;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+@keyframes l3 {
+    0% {
+        inset: 0 35px 0 0;
+    }
+    50% {
+        inset: 0 0 0 0;
+    }
+    100% {
+        inset: 0 0 0 35px;
+    }
+}
+
+@keyframes crystal-left {
+    0%{
+        transform: translate(0px, 0px);
+    }
+    50%{
+        transform: translate(0px, -5px);
+    }
+    100%{
+        transform: translate(0px, 0px);
+    }
+}
+
+@keyframes crystal-right {
+    0%{
+        transform: translate(-8px, -5px) rotate(28deg);
+    }
+    50%{
+        transform: translate(-8px, -10px) rotate(28deg);
+    }
+    100%{
+        transform: translate(-8px, -5px) rotate(28deg);
+    }
+}

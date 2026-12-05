@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choice - Arcana AI</title>
+    <link rel="stylesheet" href="./assets/yesNo/style.css">
+    <link rel="stylesheet" href="./source/font/stylesheet.css">
+</head>
+<body>
+    <div class="container">
+      <div class="click-a-card">НАЖМИ НА КАРТУ</div>
+      <div class="what-you-feel-while-watching-card">Что вы чувствуете смотря на эту карту?</div>
+        <div class="cards">
+            <div class="first card-container">
+              <div class="flip-container" type-position="left">
+                <div class="flipper">
+                  <div class="front">
+                    <img class="card-image front" src="./source/closed_card.webp" alt="Front Image" />
+                  </div>
+                  <div class="back">
+                    <img class="card-image main" src="./source/closed_card.webp" alt="Back Image" />
+                  </div>
+                </div>
+              </div>
+              <div class="title">Первая карта</div>
+            </div>
+            <div class="second card-container">
+              <div class="flip-container" type-position="right">
+                <div class="flipper">
+                  <div class="front">
+                    <img class="card-image front" src="./source/closed_card.webp" alt="Front Image" />
+                  </div>
+                  <div class="back">
+                    <img class="card-image main" src="./source/closed_card.webp" alt="Back Image" />
+                  </div>
+                </div>
+              </div>
+
+              <div class="title">Вторая карта</div>
+            </div>
+        </div>
+        <div class="gpt">
+          <div class="quatters-in-gpt-container">
+            <img class="quatters-in-gpt" src="./source/decor/quatters.webp" alt="" srcset="">
+          </div>
+        
+          <div class="loader-container">
+            <div class="loader"></div>
+          </div>
+
+          <div class="content"></div>
+        </div>
+        <div class="input-space">
+          <div class="input-border">
+            <textarea placeholder="Смотря на эту карту я чувствую..." name="" id=""></textarea>
+          </div>
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 5l7 7-7 7'/%3E%3C/svg%3E" alt="" class="next-or-submit-button">
+        </div>
+      </div>
+
+      <div class="mobile-overlay-input-space">
+        <div class="_input-border">
+          <textarea placeholder="Смотря на эту карту я чувствую..." name="" id=""></textarea>
+        </div>
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 5l7 7-7 7'/%3E%3C/svg%3E" alt="" class="_next-or-submit-button">
+      </div>
+
+      <video class="background-video" autoplay muted loop playsinline src="./source/background/background.MP4"></video>
+    </div>
+
+    <script src="./assets/travia/cards.js"></script>
+    <script src="./assets/travia/getUserId.js"></script>
+    <script src="./assets/travia/requests.js"></script>
+    <script src="./assets/travia/typeText.js"></script>
+    <script src="./assets/travia/textFromWeb.js"></script>
+    <script src="./assets/yesNo/textFromWeb.js"></script>
+    <script src="./assets/yesNo/prompt.js"></script>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="./assets/expand.js"></script>
+    <script src="./assets/travia/endOfGPT.js"></script>
+    <script src="./assets/yesNo/isMob.js"></script>
+    <script src="./assets/yesNo/script.js"></script>
+</body>
+</html>

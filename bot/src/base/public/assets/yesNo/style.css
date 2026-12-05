@@ -1,0 +1,370 @@
+@import url('https://fonts.googleapis.com/css2?family=Oi&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Vollkorn+SC:wght@400;600;700;900&display=swap');
+
+@font-face {
+    font-family: 'Snell';
+    src: url('../../source/font/snellroundhand_black.otf') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body, html{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    color: white;
+    overflow: hidden;
+}
+
+.container{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    /* background: #211e1e; */
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+}
+
+.background-video{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    object-fit: cover;
+}
+
+.cards{
+    transition: all .3s ease;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.first, .second, .third, .card-container, .anim-card-clickable, .quatters, .gpt, .click-a-card{
+    transition: all .3s ease;
+}
+
+.first{
+    transform: translate(25px, 0px) rotate(-10.89deg);
+    z-index: 1;
+}
+.second{
+    z-index: 2;
+    transform: translate(-25px, 0px) rotate(10.89deg);
+}
+
+.card-container{
+    padding: 20px 0px;
+    cursor: pointer;
+    text-align: center;
+    color: transparent;
+    font-size: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.anim-card-clickable:hover{
+    transform: translate(0px, -5px);
+}
+
+.gpt{
+    position: absolute;
+    bottom: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    transform: translate(0px, 400px);
+    font-family: 'Gilroy';
+    width: 80%;
+    height: 30%;
+    padding-top: 15px;
+    padding-left: 30px;
+    padding-right: 15px;
+    padding-bottom: 10px;
+    border-radius: 5px;
+    border: #0AFF62 2px solid;
+    text-shadow: 0px 0px 20px #EC1797;
+    filter: drop-shadow(0px 0px 10px #0AFF62);
+    box-shadow: 
+    0 0 3px #0AFF62, /* Внешнее свечение */
+    0 0 3px #0AFF62,
+    0 0 3px #0AFF62,
+    0 0 3px #0AFF62,
+    inset 0 0 3.03px #0AFF62, /* Внутреннее свечение */
+    inset 0 0 3.07px #0AFF62;
+}
+
+textarea{
+    font-family: 'Gilroy';
+    text-shadow: 0px 0px 20px #EC1797;
+}
+
+.input-space{
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    transition: all .3s ease;
+    transform: translate(0px, 400px);
+    /* background: yellow; */
+    width: 100%;
+    height: 150px;
+}
+
+.input-border, ._input-border{
+    padding: 25px;
+    width: 60%;
+    height: 50%;
+    border-radius: 5px;
+    border: #0AFF62 2px solid;
+    box-shadow: 
+    0 0 3px #0AFF62, /* Внешнее свечение */
+    0 0 3px #0AFF62,
+    0 0 3px #0AFF62,
+    0 0 3px #0AFF62,
+    inset 0 0 3.03px #0AFF62, /* Внутреннее свечение */
+    inset 0 0 3.07px #0AFF62;
+}
+
+.input-border textarea, ._input-border textarea{
+    color: white;
+    resize: none;
+    outline: none;
+    border: none;
+    background: transparent;
+    width: 100%;
+    height: 100%;
+    font-weight: 100;
+}
+
+.what-you-feel-while-watching-card{
+    position: absolute;
+    width: 80%;
+    font-size: 20px;
+    transform: translate(0px, -400px);
+    font-family: 'Snell';
+    font-weight: 400;
+    letter-spacing: 0.2rem;
+    transition: all .3s ease;
+    top: 20px;
+    text-align: center;
+}
+
+.flip-container, .flipper {
+    perspective: 1000px;
+}
+
+.flipper {
+    position: relative;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+div.front, div.back {
+    inset: 0;
+    position: absolute;
+    backface-visibility: hidden;
+}
+
+img.main, img.front, .flip-container, .flipper{
+    width: 200px;
+    height: 300px;
+}
+
+img.main, img.front{
+    box-shadow: 0px 0px 52px 0px rgba(51, 51, 51, 1);
+    transition: all .3s ease;
+}
+
+.back, .flip-container.flip .flipper{
+    transform: rotateY(180deg);
+}
+
+.quatters{
+    width: 25px;
+    margin-bottom: 16px;
+}
+
+.flipper > .back{
+    filter: drop-shadow(0px 0px 10px #EC1797);
+}
+
+.card-container > .title{
+    font-family: 'Gilroy';
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.click-a-card{
+    letter-spacing: 0.2em;
+    font-family: 'Snell';
+    color: white;
+    font-weight: 100;
+    font-size: 26px;
+    margin-bottom: 6px;
+}
+
+.anim{
+    animation: grow-shrink 1s infinite;
+}
+
+.crystals{
+    transition: all .3s ease;
+    margin-bottom: 11px;
+}
+
+.crystal-left, .crystal-right{
+    width: 25px;
+}
+
+.crystal-left{
+    animation: crystal-left 3s infinite;
+}
+
+.crystal-right{
+    transform: translate(-8px, -5px) rotate(28deg);
+    animation: crystal-right 3s 0.5s infinite;
+}
+
+.place-for-height-maximum{
+    height: 1px;
+    width: 100%;
+    background: transparent;
+}
+
+.next-or-submit-button, ._next-or-submit-button{
+    transition: all .3s ease;
+    filter: invert(1);
+    /* border: #0AFF62 2px solid; */
+    filter: drop-shadow(0px 0px 2px #0AFF62);
+    width: 30px;
+    cursor: pointer;
+}
+
+.next-or-submit-button:hover{
+    transform: scale(1.1);
+    filter: invert(0.5);
+}
+
+.quatters-in-gpt-container{
+    position: sticky;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.quatters-in-gpt{
+    transition: all .3s ease;
+    width: 25px;
+    opacity: 0;
+}
+
+.loader-container{
+    position: absolute;
+    transition: all .3s ease;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+}
+
+.loader {
+    width: 65px;
+    height: 30px;
+    padding: 0 10px;
+    position: relative;
+}
+
+.loader:before {
+    content: "";
+    position: absolute;
+    border-radius: 50px;
+    box-shadow: 0 0 0 3px inset #fff;
+    animation: l3 0.75s infinite alternate;
+}
+
+.mobile-overlay-input-space{
+    position: absolute;
+    z-index: 999;
+    transition: all .3s ease;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background: rgba(51, 51, 51, 0.856);
+    visibility: hidden;
+    opacity: 0;
+}
+
+@keyframes l3 {
+    0% {
+        inset: 0 35px 0 0;
+    }
+    50% {
+        inset: 0 0 0 0;
+    }
+    100% {
+        inset: 0 0 0 35px;
+    }
+}
+
+
+@keyframes crystal-left {
+    0%{
+        transform: translate(0px, 0px);
+    }
+    50%{
+        transform: translate(0px, -5px);
+    }
+    100%{
+        transform: translate(0px, 0px);
+    }
+}
+
+@keyframes crystal-right {
+    0%{
+        transform: translate(-8px, -5px) rotate(28deg);
+    }
+    50%{
+        transform: translate(-8px, -10px) rotate(28deg);
+    }
+    100%{
+        transform: translate(-8px, -5px) rotate(28deg);
+    }
+}
+
+@media screen and (min-height: 600px) and (max-height: 740px) {
+    .input-space{
+        bottom: 10%
+    }
+
+    .what-you-feel-while-watching-card{
+        top: 6%;
+    }
+}
+
+@media screen and (min-height: 740px) and (max-height: 800px) {
+    .input-space{
+        bottom: 10%
+    }
+
+    .what-you-feel-while-watching-card{
+        top: 11%;
+    }
+}

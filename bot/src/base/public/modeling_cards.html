@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modeling - Arcana AI</title>
+    <link rel="stylesheet" href="./assets/modeling/style.css">
+    <link rel="stylesheet" href="./source/font/stylesheet.css">
+</head>
+<body>
+    <div class="container">
+        <div class="cards">
+            <div class="second card-container">
+              <div class="flip-container" type-position="center">
+                <div class="flipper">
+                  <div class="front">
+                    <img class="card-image front" src="./source/closed_card.webp" alt="Front Image" />
+                  </div>
+                  <div class="back">
+                    <img class="card-image main" src="./source/closed_card.webp" alt="Back Image" />
+                  </div>
+                </div>
+              </div>
+
+              <div class="title">Карта</div>
+            </div>
+        </div>
+        <div class="gpt">
+          <div class="quatters-in-gpt-container">
+            <img class="quatters-in-gpt" src="./source/decor/quatters.webp" alt="" srcset="">
+          </div>
+          
+          <div class="loader-container">
+            <div class="loader"></div>
+          </div>
+          
+          <div class="content"></div>
+        </div>
+        <img src="./source/decor/gpt_background.webp" alt="" class="gpt-background">
+
+        <video class="background-video" autoplay muted loop playsinline src="./source/background/background.MP4"></video>
+    </div>
+
+    <script src="./assets/travia/cards.js"></script>
+    <script src="./assets/travia/getUserId.js"></script>
+    <script src="./assets/travia/requests.js"></script>
+    <script src="./assets/travia/typeText.js"></script>
+    <script src="./assets/modeling/prompts.js"></script>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="./assets/expand.js"></script>
+    <script src="./assets/yesNo/isMob.js"></script>
+    <script src="./assets/modeling/textForTG.js"></script>
+    <script src="./assets/travia/endOfGPT.js"></script>
+    <script src="./assets/modeling/script.js"></script>
+</body>
+</html>

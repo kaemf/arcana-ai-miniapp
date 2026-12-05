@@ -1,0 +1,384 @@
+@import url('https://fonts.googleapis.com/css2?family=Oi&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Vollkorn+SC:wght@400;600;700;900&display=swap');
+
+@font-face {
+    font-family: 'Snell';
+    src: url('../../source/font/snellroundhand_black.otf') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body, html{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    /* background: #211e1e; */
+    overflow: hidden;
+    padding-bottom: 20px;
+}
+
+.container{
+    position: relative;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    /* gap: 50px; */
+    align-items: center;
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+}
+
+.background-video{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    object-fit: cover;
+}
+
+.code-container{
+    transition: all .3s ease;
+    font-family: "Snell";
+    text-shadow: 0px 0px 20px #EC1797;
+    color: white;
+    opacity: 0;
+}
+
+.card-container > .title{
+    font-family: 'Gilroy';
+    font-weight: 600;
+    font-size: 12px;
+}
+
+.code-title{
+    font-size: 23px;
+}
+
+.code{
+    font-size: 50px;
+}
+
+.cards{
+    transition: all .3s ease;
+    display: flex;
+    margin-top: 50px;
+    gap: 5px;
+    justify-content: center;
+}
+
+.first, .second, .third, .card-container, .anim-card-clickable, .quatters, .gpt, .click-a-card{
+    transition: all .3s ease;
+}
+
+.first{
+    z-index: 1;
+}
+
+.second{
+    z-index: 3;
+}
+
+.third{
+    z-index: 1;
+}
+
+.first, .second, .third{
+    transform: translate(0px, 500px);
+    opacity: 0;
+}
+
+.card-container{
+    padding: 20px 0px;
+    text-align: center;
+    color: transparent;
+    font-size: 15px;
+    width: 130px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.card-type{
+    font-family: 'Gilroy';
+    font-weight: 900;
+    font-size: 15px;
+    font-weight: 900px;
+    height: 50px;
+    padding: 0px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.anim-card-clickable:hover{
+    cursor: pointer;
+    transform: translate(0px, -5px);
+}
+
+.container-button-categories{
+    width: 100%;
+    position: absolute;
+    transition: all .3s ease;
+    transform: translate(0px, 800px);
+    padding-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.button-categories{
+    position: relative;
+    width: 80%;
+    max-height: 80%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: wrap;
+    border-radius: 10px;
+    background: #373737;
+    color: black;
+}
+
+.permanent-item, .item-child{
+    transition: all .3s ease;
+    position: relative;
+    font-family: "Vollkorn SC", serif;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 0px 15px;
+    min-height: 30px;
+    border-radius: 14px;
+    cursor: pointer;
+}
+
+.permanent-item:hover, .item-child:hover{
+    transform: translate(0px, -5px);
+}
+
+.permanent-item{
+    background: #f8ea5d;
+}
+
+.item-child{
+    background: #eeffb0;
+}
+
+.text-viewer{
+    position: fixed;
+    visibility: hidden;
+    z-index: 999;
+    color: white;
+    background: rgba(0, 0, 0, .8);
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    opacity: 0;
+    transition: all .3s ease;
+    padding: 100px;
+}
+
+.text-content-of-viewer{
+    overflow-y: auto;
+    font-size: 20px;
+}
+
+.flip-container, .flipper {
+    perspective: 1000px;
+}
+
+.flipper {
+    position: relative;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.flipper > .back{
+    filter: drop-shadow(0px 0px 10px #EC1797);
+}
+
+div.front, div.back {
+    inset: 0;
+    position: absolute;
+    backface-visibility: hidden;
+}
+
+img.main, img.front, .flip-container, .flipper{
+    width: 130px;
+    height: 190px;
+}
+
+.back, .flip-container.flip .flipper{
+    transform: rotateY(180deg);
+}
+
+.quatters{
+    width: 25px;
+    margin-bottom: 16px;
+    opacity: 0;
+}
+
+.click-a-card{
+    opacity: 0;
+    letter-spacing: 0.2em;
+    font-family: "Snell";
+    text-shadow: 0px 0px 20px #EC1797;
+    transform: translate(0px, 20px);
+    color: white;
+    font-weight: 400;
+    font-size: 28px;
+    margin-top: 50px;
+}
+
+.anim{
+    animation: grow-shrink 1s infinite;
+}
+
+.crystals{
+    transition: all .3s ease;
+    margin-bottom: 11px;
+}
+
+.crystal-left, .crystal-right{
+    width: 25px;
+}
+
+.crystal-left{
+    animation: crystal-left 3s infinite;
+}
+
+.crystal-right{
+    transform: translate(-8px, -5px) rotate(28deg);
+    animation: crystal-right 3s 0.5s infinite;
+}
+
+.quatters-in-gpt-container{
+    position: sticky;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.quatters-in-gpt{
+    transition: all .3s ease;
+    width: 25px;
+    opacity: 0;
+}
+
+.loader-container{
+    position: absolute;
+    transition: all .3s ease;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+}
+
+.loader {
+    width: 65px;
+    height: 30px;
+    padding: 0 10px;
+    position: relative;
+}
+
+.loader:before {
+    content: "";
+    position: absolute;
+    border-radius: 50px;
+    box-shadow: 0 0 0 3px inset #fff;
+    animation: l3 0.75s infinite alternate;
+}
+
+.category{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 50px;
+    gap: 50px;
+}
+
+.sub-category{
+    transition: all .7s ease;
+    opacity: 0;
+}
+
+.sub-category.f{
+    transform: translate(-50px, 0px);
+}
+
+.sub-category.s{
+    transform: translate(50px, 0px);
+}
+
+.close-button-viewer{
+    position: absolute;
+    top: 120px;
+    right: 100px;
+    width: 50px;
+    cursor: pointer;
+}
+
+@keyframes l3 {
+    0% {
+        inset: 0 35px 0 0;
+    }
+    50% {
+        inset: 0 0 0 0;
+    }
+    100% {
+        inset: 0 0 0 35px;
+    }
+}
+
+@keyframes crystal-left {
+    0%{
+        transform: translate(0px, 0px);
+    }
+    50%{
+        transform: translate(0px, -5px);
+    }
+    100%{
+        transform: translate(0px, 0px);
+    }
+}
+
+@keyframes crystal-right {
+    0%{
+        transform: translate(-8px, -5px) rotate(28deg);
+    }
+    50%{
+        transform: translate(-8px, -10px) rotate(28deg);
+    }
+    100%{
+        transform: translate(-8px, -5px) rotate(28deg);
+    }
+}
+
+@keyframes grow-shrink {
+    0% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.2);
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
